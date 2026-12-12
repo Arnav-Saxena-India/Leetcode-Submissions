@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Arnav-Saxena-India/Leetcode-Submissions/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/Arnav-Saxena-India/Leetcode-Submissions/tree/master/1046-last-stone-weight) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arnav-Saxena-India/Leetcode-Submissions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3355-zero-array-transformation-i](https://github.com/Arnav-Saxena-India/Leetcode-Submissions/tree/master/3355-zero-array-transformation-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Arnav-Saxena-India/Leetcode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Arnav-Saxena-India/Leetcode-Submissions/tree/master/1004-max-consecutive-ones-iii) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Arnav-Saxena-India/Leetcode-Submissions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3355-zero-array-transformation-i](https://github.com/Arnav-Saxena-India/Leetcode-Submissions/tree/master/3355-zero-array-transformation-i) |
 ## Stack
 |  |
 | ------- |
